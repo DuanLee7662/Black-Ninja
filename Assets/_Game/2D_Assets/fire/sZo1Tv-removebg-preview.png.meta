@@ -1,0 +1,699 @@
+fileFormatVersion: 2
+guid: aad219e97f95e0143acff876b33f31a8
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 301
+        width: 73
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c63ed050ba4d90441acd91a78a35c312
+      internalID: -1387965462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 301
+        width: 70
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e20f99519bce094d804524d3329e537
+      internalID: 1415869590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 301
+        width: 73
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eaa0844c5c34ce49ac3799d18ecbeea
+      internalID: -1860458168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 301
+        width: 73
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e517dd2e7cda3f04b98365ff27fc662c
+      internalID: 1518460268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 301
+        width: 62
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6c60f2ca25accb4298a3981e7e247dd
+      internalID: 598059017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 301
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ceb5c3c0377dbc48b4b7fc59287b394
+      internalID: -1122531653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 206
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c78fad8364c19364ca8df7150184df8b
+      internalID: 1284255302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 211
+        width: 45
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9564c74d087188e489f9627f40a76bb7
+      internalID: -1891435391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 214
+        width: 48
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bd8e5e0f88d18d468d696cb6d4681d0
+      internalID: -12538980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 147
+        width: 96
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d51ffd147ef15604b82ddc1c24a8d068
+      internalID: -1632122965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 147
+        width: 94
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58b9d48f148907478c0cecd3e26dfe9
+      internalID: -188092747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 147
+        width: 96
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ab4f7514a64f04429f88089638e332a
+      internalID: 839812018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 147
+        width: 95
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff62b621dd0cefb4793851a9535619cc
+      internalID: -2118007560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 147
+        width: 97
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df36c4123c290444a9e21b9d57ad6a46
+      internalID: -536772899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 147
+        width: 97
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5012e067611764429c149c7c4d9458d
+      internalID: -564438069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 46
+        width: 78
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac2d34296db779f4abd202530fdd8b88
+      internalID: 349146582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_56
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 49
+        width: 94
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b5ea0a88c79b54dbbdbd741b1d464a
+      internalID: 2079132483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_57
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 49
+        width: 86
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ebdbba1874d77b4ca4099af7eff5bd9
+      internalID: -2036413621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_59
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 41
+        width: 65
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71e2b9682c91b6a44ac5a5c4cd625e35
+      internalID: 482989025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 221
+        width: 48
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e688fd55bcee146bb1c18a3d2bb0cb
+      internalID: -1211520848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 223
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c17e1944ae9b0424c801602930f252dd
+      internalID: 516579161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 37
+        width: 63
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96f80d8e876d6ee4c9ea9ffee6c7dd7d
+      internalID: 1580011327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sZo1Tv-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 29
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e736b8b1e411a49b8473ed206002ef
+      internalID: 2124172209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      sZo1Tv-removebg-preview_0: -1211520848
+      sZo1Tv-removebg-preview_1: 516579161
+      sZo1Tv-removebg-preview_10: 1415869590
+      sZo1Tv-removebg-preview_11: -59495504
+      sZo1Tv-removebg-preview_12: -1860458168
+      sZo1Tv-removebg-preview_13: 327964420
+      sZo1Tv-removebg-preview_14: 253459847
+      sZo1Tv-removebg-preview_15: 1518460268
+      sZo1Tv-removebg-preview_16: 598059017
+      sZo1Tv-removebg-preview_17: 184761466
+      sZo1Tv-removebg-preview_18: -1122531653
+      sZo1Tv-removebg-preview_19: -1674363342
+      sZo1Tv-removebg-preview_2: 1580011327
+      sZo1Tv-removebg-preview_20: 1376461109
+      sZo1Tv-removebg-preview_21: -1703444813
+      sZo1Tv-removebg-preview_22: -1602408771
+      sZo1Tv-removebg-preview_23: -772075152
+      sZo1Tv-removebg-preview_24: -1899306159
+      sZo1Tv-removebg-preview_25: -1759115640
+      sZo1Tv-removebg-preview_26: 1284255302
+      sZo1Tv-removebg-preview_27: -787013490
+      sZo1Tv-removebg-preview_28: -966727511
+      sZo1Tv-removebg-preview_29: -1891435391
+      sZo1Tv-removebg-preview_3: 2124172209
+      sZo1Tv-removebg-preview_30: -12538980
+      sZo1Tv-removebg-preview_31: -190050820
+      sZo1Tv-removebg-preview_32: -1501360805
+      sZo1Tv-removebg-preview_33: 259004548
+      sZo1Tv-removebg-preview_34: 1842907440
+      sZo1Tv-removebg-preview_35: -772581108
+      sZo1Tv-removebg-preview_36: 128453260
+      sZo1Tv-removebg-preview_37: 1504154995
+      sZo1Tv-removebg-preview_38: 484256081
+      sZo1Tv-removebg-preview_39: 1899195152
+      sZo1Tv-removebg-preview_4: 1963929468
+      sZo1Tv-removebg-preview_40: -1450955236
+      sZo1Tv-removebg-preview_41: 1225144616
+      sZo1Tv-removebg-preview_42: -830871442
+      sZo1Tv-removebg-preview_43: 884867294
+      sZo1Tv-removebg-preview_44: 620544665
+      sZo1Tv-removebg-preview_45: -1632122965
+      sZo1Tv-removebg-preview_46: -188092747
+      sZo1Tv-removebg-preview_47: 839812018
+      sZo1Tv-removebg-preview_48: -2118007560
+      sZo1Tv-removebg-preview_49: -536772899
+      sZo1Tv-removebg-preview_5: 658741671
+      sZo1Tv-removebg-preview_50: -564438069
+      sZo1Tv-removebg-preview_51: 349146582
+      sZo1Tv-removebg-preview_52: -776694088
+      sZo1Tv-removebg-preview_53: -1697443847
+      sZo1Tv-removebg-preview_54: 1126555482
+      sZo1Tv-removebg-preview_55: -1973404750
+      sZo1Tv-removebg-preview_56: 2079132483
+      sZo1Tv-removebg-preview_57: -2036413621
+      sZo1Tv-removebg-preview_58: 1691123376
+      sZo1Tv-removebg-preview_59: 482989025
+      sZo1Tv-removebg-preview_6: 2146466838
+      sZo1Tv-removebg-preview_60: 552463627
+      sZo1Tv-removebg-preview_61: -1254491965
+      sZo1Tv-removebg-preview_62: 1278294878
+      sZo1Tv-removebg-preview_63: 1281031438
+      sZo1Tv-removebg-preview_64: 1694456758
+      sZo1Tv-removebg-preview_65: 744879460
+      sZo1Tv-removebg-preview_66: -1098299637
+      sZo1Tv-removebg-preview_67: 1031817680
+      sZo1Tv-removebg-preview_68: 1274108465
+      sZo1Tv-removebg-preview_69: -558565863
+      sZo1Tv-removebg-preview_7: -1387965462
+      sZo1Tv-removebg-preview_70: 347923006
+      sZo1Tv-removebg-preview_71: -1667667868
+      sZo1Tv-removebg-preview_72: 1815602015
+      sZo1Tv-removebg-preview_73: -1801638939
+      sZo1Tv-removebg-preview_74: -671789269
+      sZo1Tv-removebg-preview_75: -102649303
+      sZo1Tv-removebg-preview_76: -1779781162
+      sZo1Tv-removebg-preview_77: 1625838376
+      sZo1Tv-removebg-preview_78: 795850489
+      sZo1Tv-removebg-preview_79: 209187177
+      sZo1Tv-removebg-preview_8: 103815359
+      sZo1Tv-removebg-preview_80: -247369974
+      sZo1Tv-removebg-preview_9: 676851196
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

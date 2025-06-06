@@ -1,0 +1,658 @@
+fileFormatVersion: 2
+guid: c2e3730cb3f22f648a67b013ba611729
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 350
+        width: 295
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 299f69140c3b0b04eb08379b3ec93bc3
+      internalID: -1654339953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 301
+        width: 294
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d9f4104317b69444895066bce0f81bf
+      internalID: -1270048922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 252
+        width: 295
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ae6e372f176fe74695e523735b0f5e3
+      internalID: 774376265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_72
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 105
+        width: 46
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 784559b3088ce93469a0d9f3682107fb
+      internalID: -615233165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_73
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 105
+        width: 45
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b89a469e32b16a44ba52987e39a1f769
+      internalID: 1576307000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_75
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 105
+        width: 48
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8628229e90853c74cadda82a0796eec8
+      internalID: -577487587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_76
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 105
+        width: 49
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db3b4a74a2492454bb746880a28ac3fa
+      internalID: -1041927530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_81
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 105
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a24b45fe4ac6a04683c25ea42db85c9
+      internalID: -1189241142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_83
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 105
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b36fc948de76443876f07a5860d3a2
+      internalID: 203895708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_91
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 7
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75ea8d87e5fc844599e3525a4ff78f5
+      internalID: 728607171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_92
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 7
+        width: 47
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e214354f09efe46af6a68a175fa09c
+      internalID: -1032356389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_93
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 7
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b43e1305d0ff4a4eb6215120647dfc6
+      internalID: 210564536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_94
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 7
+        width: 54
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d863e68e016d3644fbc7a91a5a9a3cfd
+      internalID: 315718199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_96
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 7
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d1c0ffae6fa834cb31e07a34d2a3f1
+      internalID: 972083770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_99
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 7
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57d317002c10cf9489021777ada96af9
+      internalID: 2040133017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 205
+        width: 297
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae83d810ddcad14daaa099bfc090b66
+      internalID: 118878580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 349
+        width: 268
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45bf8fcc090fd444bb4e5bc38074b338
+      internalID: -1309067525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 300
+        width: 260
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bcad373bdbb78545b69abf10192e893
+      internalID: 1156828815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 253
+        width: 259
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bf570dfed6a8a545bcebc9aaf333779
+      internalID: 1825794987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FEON2o-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 202
+        width: 256
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 679489805275ef1478c874afaaa98806
+      internalID: -148879726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      FEON2o-removebg-preview_0: 118878580
+      FEON2o-removebg-preview_1: -1309067525
+      FEON2o-removebg-preview_10: -1997808186
+      FEON2o-removebg-preview_100: 41568965
+      FEON2o-removebg-preview_101: 1391239016
+      FEON2o-removebg-preview_102: -1529021011
+      FEON2o-removebg-preview_11: 707663814
+      FEON2o-removebg-preview_12: 363254887
+      FEON2o-removebg-preview_13: -1654339953
+      FEON2o-removebg-preview_14: -136589820
+      FEON2o-removebg-preview_15: 561494071
+      FEON2o-removebg-preview_16: 383331037
+      FEON2o-removebg-preview_17: 2142561516
+      FEON2o-removebg-preview_18: -1298042495
+      FEON2o-removebg-preview_19: -1461136257
+      FEON2o-removebg-preview_2: 1156828815
+      FEON2o-removebg-preview_20: -1270048922
+      FEON2o-removebg-preview_21: -899334446
+      FEON2o-removebg-preview_22: 1197236606
+      FEON2o-removebg-preview_23: 69683674
+      FEON2o-removebg-preview_24: 1958052473
+      FEON2o-removebg-preview_25: -779080753
+      FEON2o-removebg-preview_26: -22140670
+      FEON2o-removebg-preview_27: 1836221428
+      FEON2o-removebg-preview_28: -2061209329
+      FEON2o-removebg-preview_29: -44638864
+      FEON2o-removebg-preview_3: 1825794987
+      FEON2o-removebg-preview_30: 505837029
+      FEON2o-removebg-preview_31: 1158225000
+      FEON2o-removebg-preview_32: -822267597
+      FEON2o-removebg-preview_33: -726573755
+      FEON2o-removebg-preview_34: -18432698
+      FEON2o-removebg-preview_35: -1534586816
+      FEON2o-removebg-preview_36: 1587411992
+      FEON2o-removebg-preview_37: -1346405022
+      FEON2o-removebg-preview_38: 774376265
+      FEON2o-removebg-preview_39: -166765848
+      FEON2o-removebg-preview_4: -148879726
+      FEON2o-removebg-preview_40: 436685358
+      FEON2o-removebg-preview_41: -1334086146
+      FEON2o-removebg-preview_42: -1305287516
+      FEON2o-removebg-preview_43: 768577162
+      FEON2o-removebg-preview_44: 81004241
+      FEON2o-removebg-preview_45: -596028488
+      FEON2o-removebg-preview_46: -424838187
+      FEON2o-removebg-preview_47: 641750112
+      FEON2o-removebg-preview_48: 89573262
+      FEON2o-removebg-preview_49: -1188330995
+      FEON2o-removebg-preview_5: -499426781
+      FEON2o-removebg-preview_50: -963785056
+      FEON2o-removebg-preview_51: 1729579439
+      FEON2o-removebg-preview_52: -1432478500
+      FEON2o-removebg-preview_53: 620997576
+      FEON2o-removebg-preview_54: 1622366979
+      FEON2o-removebg-preview_55: 370434417
+      FEON2o-removebg-preview_56: -1588401484
+      FEON2o-removebg-preview_57: -1815545254
+      FEON2o-removebg-preview_58: -1542896517
+      FEON2o-removebg-preview_59: 1061558637
+      FEON2o-removebg-preview_6: -1815688465
+      FEON2o-removebg-preview_60: -680478464
+      FEON2o-removebg-preview_61: -273204363
+      FEON2o-removebg-preview_62: 1102526894
+      FEON2o-removebg-preview_63: -1047901235
+      FEON2o-removebg-preview_64: -347119467
+      FEON2o-removebg-preview_65: 869635445
+      FEON2o-removebg-preview_66: 2045161953
+      FEON2o-removebg-preview_67: 175535617
+      FEON2o-removebg-preview_68: 183215100
+      FEON2o-removebg-preview_69: -1017898480
+      FEON2o-removebg-preview_7: -45921449
+      FEON2o-removebg-preview_70: 1188718673
+      FEON2o-removebg-preview_71: 1400508100
+      FEON2o-removebg-preview_72: -615233165
+      FEON2o-removebg-preview_73: 1576307000
+      FEON2o-removebg-preview_74: -66651338
+      FEON2o-removebg-preview_75: -577487587
+      FEON2o-removebg-preview_76: -1041927530
+      FEON2o-removebg-preview_77: 610058073
+      FEON2o-removebg-preview_78: 215914207
+      FEON2o-removebg-preview_79: -1333145809
+      FEON2o-removebg-preview_8: -900501649
+      FEON2o-removebg-preview_80: 351910730
+      FEON2o-removebg-preview_81: -1189241142
+      FEON2o-removebg-preview_82: 773429544
+      FEON2o-removebg-preview_83: 203895708
+      FEON2o-removebg-preview_84: 738545890
+      FEON2o-removebg-preview_85: -1694158832
+      FEON2o-removebg-preview_86: 369663179
+      FEON2o-removebg-preview_87: 657245066
+      FEON2o-removebg-preview_88: -1835457729
+      FEON2o-removebg-preview_89: -1033001672
+      FEON2o-removebg-preview_9: -1441468896
+      FEON2o-removebg-preview_90: -742567634
+      FEON2o-removebg-preview_91: 728607171
+      FEON2o-removebg-preview_92: -1032356389
+      FEON2o-removebg-preview_93: 210564536
+      FEON2o-removebg-preview_94: 315718199
+      FEON2o-removebg-preview_95: 2066325108
+      FEON2o-removebg-preview_96: 972083770
+      FEON2o-removebg-preview_97: 957440518
+      FEON2o-removebg-preview_98: 985881731
+      FEON2o-removebg-preview_99: 2040133017
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

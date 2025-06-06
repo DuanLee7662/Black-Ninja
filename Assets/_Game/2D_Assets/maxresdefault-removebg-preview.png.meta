@@ -1,0 +1,426 @@
+fileFormatVersion: 2
+guid: e176f9098985bf44b80ef93d31bb9d85
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 175
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c63fcfd67297f864ab19832e3e654f48
+      internalID: -1073712638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 172
+        width: 84
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27e793144e4acc04987d6e913436a83d
+      internalID: 75646096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 173
+        width: 21
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaeec9467c6439f4d85f25034b2f96a6
+      internalID: 1099745828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 162
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 858b8b52c8990094390a2c910c0a0a27
+      internalID: 176493259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 167
+        width: 26
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4098f20c599619743b4f3d8c6bba37e6
+      internalID: 467366448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 175
+        width: 105
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc4c0b1f489a51a42bd3b90c07ac46b6
+      internalID: -135653335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 72
+        width: 67
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5ad61d0ff3bb1740a248ac1dbf0e09f
+      internalID: -312288490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 71
+        width: 74
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1917ca6b6ca24d43884650479c14c58
+      internalID: -243764935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 70
+        width: 111
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 606e9a26654dc6a40bb2a889b832c342
+      internalID: -456257949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 76
+        width: 65
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa59eb6ebd0f9f4b9bb6ab2b4bf5dcc
+      internalID: 1569515266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 72
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 329313df73e119a48a5b3993ef4cca58
+      internalID: -444170042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maxresdefault-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 65
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a361999db55ed7468c899ee9ff4ba1d
+      internalID: 1758437258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      maxresdefault-removebg-preview_0: 1758437258
+      maxresdefault-removebg-preview_1: -1073712638
+      maxresdefault-removebg-preview_10: -1104853734
+      maxresdefault-removebg-preview_11: 722457471
+      maxresdefault-removebg-preview_12: -312288490
+      maxresdefault-removebg-preview_13: 1614937876
+      maxresdefault-removebg-preview_14: -243764935
+      maxresdefault-removebg-preview_15: 324084325
+      maxresdefault-removebg-preview_16: 1718456461
+      maxresdefault-removebg-preview_17: 1127108026
+      maxresdefault-removebg-preview_18: -1924269532
+      maxresdefault-removebg-preview_19: -167512152
+      maxresdefault-removebg-preview_2: -2047513622
+      maxresdefault-removebg-preview_20: 53049046
+      maxresdefault-removebg-preview_21: 934321617
+      maxresdefault-removebg-preview_22: 1623157952
+      maxresdefault-removebg-preview_23: -456257949
+      maxresdefault-removebg-preview_24: -1541421234
+      maxresdefault-removebg-preview_25: -1667672098
+      maxresdefault-removebg-preview_26: 838250564
+      maxresdefault-removebg-preview_27: 1569515266
+      maxresdefault-removebg-preview_28: -935602114
+      maxresdefault-removebg-preview_29: -980275436
+      maxresdefault-removebg-preview_3: 75646096
+      maxresdefault-removebg-preview_30: -121373629
+      maxresdefault-removebg-preview_31: 1229764947
+      maxresdefault-removebg-preview_32: 788735330
+      maxresdefault-removebg-preview_33: 769466686
+      maxresdefault-removebg-preview_34: -1848797598
+      maxresdefault-removebg-preview_35: -2094929671
+      maxresdefault-removebg-preview_36: -1855081878
+      maxresdefault-removebg-preview_37: -444170042
+      maxresdefault-removebg-preview_38: 1513222166
+      maxresdefault-removebg-preview_4: 1099745828
+      maxresdefault-removebg-preview_5: 176493259
+      maxresdefault-removebg-preview_6: 467366448
+      maxresdefault-removebg-preview_7: -135653335
+      maxresdefault-removebg-preview_8: 1000214547
+      maxresdefault-removebg-preview_9: 918293357
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
